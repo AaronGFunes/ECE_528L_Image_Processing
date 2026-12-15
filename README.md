@@ -11,3 +11,17 @@ The Image Processing lab interfaces with the following:
 
 The `img` folder contains the source images (`cat.jpg` and `pikachu.png`). They were converted to the
 `cat` and `pikachu` arrays in the CCS project using `tools/image_to_st7735.py`.
+
+## Overview
+
+## Components Used
+    - MSP432 LaunchPad
+    - USB-A to Micro-USB Cable
+    - 1.8" Color TFT LCD Display (ST7735R)
+
+## Analysis and Results
+
+
+## Known Issues or Limitations
+
+## References
