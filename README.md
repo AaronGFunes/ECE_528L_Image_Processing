@@ -13,6 +13,7 @@ The `img` folder contains the source images (`cat.jpg` and `pikachu.png`). They 
 `cat` and `pikachu` arrays in the CCS project using `tools/image_to_st7735.py`.
 
 ## Overview
+Utilizing SPI communications drive an LCD screen. Button presses will handle which image is outputted and if the edge detection is applied.
 
 ## Components Used
     - MSP432 LaunchPad
@@ -20,7 +21,7 @@ The `img` folder contains the source images (`cat.jpg` and `pikachu.png`). They 
     - 1.8" Color TFT LCD Display (ST7735R)
 
 ## Analysis and Results
-
+Images cycled correctly, filter was applied.
 
 ## Known Issues or Limitations
 
